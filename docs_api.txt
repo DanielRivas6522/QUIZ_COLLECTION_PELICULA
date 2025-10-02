@@ -1,0 +1,192 @@
+
+
+principal: /api/peliculas
+
+
+GET /api/peliculas
+
+
+Ejemplo:
+GET /api/peliculas
+
+
+Respuesta 200:
+[
+  {
+    "_id": "68de8f8753f29b05fe7ed819",
+    "titulo": "Inception",
+    "genero": [
+      "Ciencia Ficción",
+      "Acción"
+    ],
+    "director": "Christopher Nolan",
+    "anio": 2010,
+    "duracion": 148,
+    "calificacion": 8.8,
+    "__v": 0,
+    "createdAt": "2025-10-02T14:43:19.975Z",
+    "updatedAt": "2025-10-02T14:43:19.975Z"
+  },
+  {
+    "_id": "68de8f8753f29b05fe7ed81a",
+    "titulo": "La Resurreccion De freezer",
+    "genero": [
+      "Accion",
+      "Drama"
+    ],
+    "director": "Daniel Rivas",
+    "anio": 2014,
+    "duracion": 169,
+    "calificacion": 8.6,
+    "__v": 0,
+    "createdAt": "2025-10-02T14:43:19.976Z",
+    "updatedAt": "2025-10-02T14:43:19.976Z"
+  },
+  {
+    "_id": "68de8f8753f29b05fe7ed81b",
+    "titulo": "Pocoyo",
+    "genero": [
+      "Comedia",
+      "Crimen"
+    ],
+    "director": "Daniel Rivas",
+    "anio": 2008,
+    "duracion": 152,
+    "calificacion": 9,
+    "__v": 0,
+    "createdAt": "2025-10-02T14:43:19.977Z",
+    "updatedAt": "2025-10-02T14:43:19.977Z"
+  },
+  {
+    "_id": "68de8f8753f29b05fe7ed81c",
+    "titulo": "Pocoyo 2",
+    "genero": [
+      "Terror",
+      "Acción"
+    ],
+    "director": "Daniel Rivas",
+    "anio": 2010,
+    "duracion": 136,
+    "calificacion": 8.7,
+    "__v": 0,
+    "createdAt": "2025-10-02T14:43:19.977Z",
+    "updatedAt": "2025-10-02T14:43:19.977Z"
+  },
+  {
+    "_id": "68de8f8753f29b05fe7ed81d",
+    "titulo": "Titanic",
+    "genero": [
+      "Romance",
+      "Drama"
+    ],
+    "director": "James Cameron",
+    "anio": 1997,
+    "duracion": 195,
+    "calificacion": 7.8,
+    "__v": 0,
+    "createdAt": "2025-10-02T14:43:19.977Z",
+    "updatedAt": "2025-10-02T14:43:19.977Z"
+  },
+  {
+    "_id": "68de8f8753f29b05fe7ed81e",
+    "titulo": "Avatar",
+    "genero": [
+      "Ciencia Ficción",
+      "Aventura"
+    ],
+    "director": "yo",
+    "anio": 2000,
+    "duracion": 162,
+    "calificacion": 7.9,
+    "__v": 0,
+    "createdAt": "2025-10-02T14:43:19.977Z",
+    "updatedAt": "2025-10-02T14:43:19.977Z"
+  }
+]
+
+GET /api/peliculas/68de8f8753f29b05fe7ed819
+
+Respuesta:
+{
+  "_id": "68de8f8753f29b05fe7ed819",
+  "titulo": "Inception",
+  "genero": [
+    "Ciencia Ficción",
+    "Acción"
+  ],
+  "director": "Christopher Nolan",
+  "anio": 2010,
+  "duracion": 148,
+  "calificacion": 8.8,
+  "__v": 0,
+  "createdAt": "2025-10-02T14:43:19.975Z",
+  "updatedAt": "2025-10-02T14:43:19.975Z"
+}
+
+POST /api/peliculas
+
+
+Body JSON:
+{
+	"titulo": "Rapidos Y furiosos",
+	"genero": ["Acción","Drama"],
+	"director": "No se",
+	"anio": 2024,
+	"duracion": 120,
+	"calificacion": 10
+}
+
+Respuesta:
+{
+  "titulo": "Rapidos Y furiosos",
+  "genero": [
+    "Acción",
+    "Drama"
+  ],
+  "director": "No se",
+  "anio": 2024,
+  "duracion": 120,
+  "calificacion": 10,
+  "_id": "68de9264ffeb00be56069a3b",
+  "createdAt": "2025-10-02T14:55:32.989Z",
+  "updatedAt": "2025-10-02T14:55:32.989Z",
+  "__v": 0
+}
+
+PUT http://localhost:3000/api/peliculas/68de8f8753f29b05fe7ed819
+
+
+Body JSON:
+{
+	"duracion": 125,
+	"calificacion": 9
+}
+
+Respuesta:
+{
+  "_id": "68de8f8753f29b05fe7ed819",
+  "titulo": "Inception",
+  "genero": [
+    "Ciencia Ficción",
+    "Acción"
+  ],
+  "director": "Christopher Nolan",
+  "anio": 2010,
+  "duracion": 125,
+  "calificacion": 9,
+  "__v": 0,
+  "createdAt": "2025-10-02T14:43:19.975Z",
+  "updatedAt": "2025-10-02T15:02:47.649Z"
+}
+
+
+DELETE /api/peliculas/68de8f8753f29b05fe7ed819
+
+
+
+Respuesta:
+{
+  "mensaje": "Pelicula eliminada"
+}
+
+
